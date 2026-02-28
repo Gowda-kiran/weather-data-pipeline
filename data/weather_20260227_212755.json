@@ -1,0 +1,222 @@
+[
+    {
+        "coord": {
+            "lon": 80.2785,
+            "lat": 13.0878
+        },
+        "weather": [
+            {
+                "id": 800,
+                "main": "Clear",
+                "description": "clear sky",
+                "icon": "01n"
+            }
+        ],
+        "base": "stations",
+        "main": {
+            "temp": 25.86,
+            "feels_like": 26.41,
+            "temp_min": 25.86,
+            "temp_max": 25.86,
+            "pressure": 1009,
+            "humidity": 73,
+            "sea_level": 1009,
+            "grnd_level": 1008
+        },
+        "visibility": 10000,
+        "wind": {
+            "speed": 5.99,
+            "deg": 112,
+            "gust": 8.36
+        },
+        "clouds": {
+            "all": 2
+        },
+        "dt": 1772207444,
+        "sys": {
+            "country": "IN",
+            "sunrise": 1772153780,
+            "sunset": 1772196443
+        },
+        "timezone": 19800,
+        "id": 1264527,
+        "name": "Chennai",
+        "cod": 200
+    },
+    {
+        "coord": {
+            "lon": 77.6033,
+            "lat": 12.9762
+        },
+        "weather": [
+            {
+                "id": 804,
+                "main": "Clouds",
+                "description": "overcast clouds",
+                "icon": "04n"
+            }
+        ],
+        "base": "stations",
+        "main": {
+            "temp": 26.67,
+            "feels_like": 26.54,
+            "temp_min": 26.67,
+            "temp_max": 26.67,
+            "pressure": 1009,
+            "humidity": 38,
+            "sea_level": 1009,
+            "grnd_level": 912
+        },
+        "visibility": 10000,
+        "wind": {
+            "speed": 4.16,
+            "deg": 131,
+            "gust": 6.17
+        },
+        "clouds": {
+            "all": 99
+        },
+        "dt": 1772207428,
+        "sys": {
+            "country": "IN",
+            "sunrise": 1772154417,
+            "sunset": 1772197089
+        },
+        "timezone": 19800,
+        "id": 1277333,
+        "name": "Bengaluru",
+        "cod": 200
+    },
+    {
+        "coord": {
+            "lon": 72.8479,
+            "lat": 19.0144
+        },
+        "weather": [
+            {
+                "id": 800,
+                "main": "Clear",
+                "description": "clear sky",
+                "icon": "01n"
+            }
+        ],
+        "base": "stations",
+        "main": {
+            "temp": 25.2,
+            "feels_like": 25.34,
+            "temp_min": 25.2,
+            "temp_max": 25.2,
+            "pressure": 1010,
+            "humidity": 60,
+            "sea_level": 1010,
+            "grnd_level": 1010
+        },
+        "visibility": 10000,
+        "wind": {
+            "speed": 2.65,
+            "deg": 282,
+            "gust": 2.99
+        },
+        "clouds": {
+            "all": 0
+        },
+        "dt": 1772207584,
+        "sys": {
+            "country": "IN",
+            "sunrise": 1772155785,
+            "sunset": 1772198004
+        },
+        "timezone": 19800,
+        "id": 1275339,
+        "name": "Mumbai",
+        "cod": 200
+    },
+    {
+        "coord": {
+            "lon": 77.2167,
+            "lat": 28.6667
+        },
+        "weather": [
+            {
+                "id": 800,
+                "main": "Clear",
+                "description": "clear sky",
+                "icon": "01n"
+            }
+        ],
+        "base": "stations",
+        "main": {
+            "temp": 25.1,
+            "feels_like": 24.11,
+            "temp_min": 25.1,
+            "temp_max": 25.1,
+            "pressure": 1007,
+            "humidity": 17,
+            "sea_level": 1007,
+            "grnd_level": 981
+        },
+        "visibility": 10000,
+        "wind": {
+            "speed": 2.21,
+            "deg": 328,
+            "gust": 3.63
+        },
+        "clouds": {
+            "all": 0
+        },
+        "dt": 1772207716,
+        "sys": {
+            "country": "IN",
+            "sunrise": 1772155134,
+            "sunset": 1772196558
+        },
+        "timezone": 19800,
+        "id": 1273294,
+        "name": "Delhi",
+        "cod": 200
+    },
+    {
+        "coord": {
+            "lon": 78.4744,
+            "lat": 17.3753
+        },
+        "weather": [
+            {
+                "id": 803,
+                "main": "Clouds",
+                "description": "broken clouds",
+                "icon": "04n"
+            }
+        ],
+        "base": "stations",
+        "main": {
+            "temp": 28.61,
+            "feels_like": 27.56,
+            "temp_min": 28.61,
+            "temp_max": 28.61,
+            "pressure": 1008,
+            "humidity": 30,
+            "sea_level": 1008,
+            "grnd_level": 946
+        },
+        "visibility": 10000,
+        "wind": {
+            "speed": 2.86,
+            "deg": 148,
+            "gust": 4.97
+        },
+        "clouds": {
+            "all": 66
+        },
+        "dt": 1772207010,
+        "sys": {
+            "country": "IN",
+            "sunrise": 1772154373,
+            "sunset": 1772196716
+        },
+        "timezone": 19800,
+        "id": 1269843,
+        "name": "Hyderabad",
+        "cod": 200
+    }
+]

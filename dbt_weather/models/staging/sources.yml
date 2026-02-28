@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: staging
+    database: WEATHER_PIPELINE
+    schema: STAGING
+    tables:
+      - name: weather_cleaned

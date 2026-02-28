@@ -1,0 +1,42 @@
+version: 2
+
+models:
+  - name: dim_city
+    columns:
+      - name: city_id
+        tests:
+          - unique
+          - not_null
+      - name: city
+        tests:
+          - not_null
+
+  - name: dim_date
+    columns:
+      - name: date_id
+        tests:
+          - unique
+          - not_null
+
+  - name: dim_weather_condition
+    columns:
+      - name: condition_id
+        tests:
+          - unique
+          - not_null
+
+  - name: fact_weather_readings
+    columns:
+      - name: reading_id
+        tests:
+          - unique
+          - not_null
+      - name: city_id
+        tests:
+          - not_null
+      - name: date_id
+        tests:
+          - not_null
+      - name: condition_id
+        tests:
+          - not_null
